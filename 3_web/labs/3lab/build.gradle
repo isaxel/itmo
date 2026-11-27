@@ -1,0 +1,40 @@
+plugins {
+    id 'java'
+    id 'war'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+dependencies {
+    compileOnly 'org.projectlombok:lombok:1.18.42'
+    annotationProcessor 'org.projectlombok:lombok:1.18.42'
+
+    providedCompile 'jakarta.platform:jakarta.jakartaee-api:10.0.0'
+    compileOnly 'jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+
+//    compileOnly('jakarta.validation:jakarta.validation-api:3.1.0')
+//    compileOnly('jakarta.enterprise:jakarta.enterprise.cdi-api:4.1.0')
+//    compileOnly('jakarta.json.bind:jakarta.json.bind-api:3.0.1')
+//    compileOnly('jakarta.servlet:jakarta.servlet-api:6.1.0')
+//    compileOnly('jakarta.ejb:jakarta.ejb-api:4.0.1')
+    compileOnly 'jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.0'
+    compileOnly 'org.glassfish.web:jakarta.servlet.jsp.jstl:3.0.1'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+war {
+    // Имя итогового файла
+    archiveFileName = '3lab.war'
+}
