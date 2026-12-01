@@ -209,7 +209,7 @@ function drawPoints() {
 }
 
 
-canvas.addEventListener('click', async (event) => {
+canvas.addEventListener('click', (event) => {
     graphError.textContent = '';
     const rc = validateR();
     if (!rc.ok) {

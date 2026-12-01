@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Лабораторная работа №2</title>
+    <title>Лабораторная работа №3</title>
     <link rel="stylesheet" href="${pageContext.request.contextPath}/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -116,7 +116,6 @@
         </c:forEach>
     ];
     window.CONTROLLER_URL = "${pageContext.request.contextPath}/controller";
-    <%--window.HOME_URL = "${pageContext.request.contextPath}/";--%>
 </script>
 <script src="${pageContext.request.contextPath}/js/main.js"></script>
 </body>
