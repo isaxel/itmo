@@ -218,7 +218,7 @@ canvas.addEventListener('click', (event) => {
     }
 
     const rect = canvas.getBoundingClientRect();
-    const scale = SIZE / rect.width; // canvas может быть уменьшен CSS
+    const scale = SIZE / rect.width;
     const mx = (event.clientX - rect.left) * scale;
     const my = (event.clientY - rect.top) * scale;
     const x = ((mx - CENTER) / R_PX) * rc.value;
