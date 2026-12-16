@@ -1,0 +1,3 @@
+[submodule "5_computer_graphics_algorithms/labs/5lab"]
+	path = 5_computer_graphics_algorithms/labs/5lab
+	url = https://github.com/isaxel/raytracing-cga-5lab.git
